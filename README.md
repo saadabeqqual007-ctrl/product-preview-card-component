@@ -40,6 +40,10 @@ While building this project, I practiced:
 * Improve accessibility features
 * Optimize spacing and sizing using relative units
 
+## Live Site
+
+https://saadabeqqual007-ctrl.github.io/product-preview-card-component/
+
 ## Author
 
 * GitHub: [saadabeqqual007-ctrl](https://github.com/saadabeqqual007-ctrl)
